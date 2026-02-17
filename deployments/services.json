@@ -1,0 +1,21 @@
+{
+  "services": [
+    {
+      "name": "VL API",
+      "path": "../../vl_api"
+    },
+    {
+      "name": "VL Kry Lambda",
+      "path": "../../vl_kry/lambda"
+    },
+    {
+      "name": "VL Kry Chartback",
+      "path": "../../vl_kry/chartback"
+    },
+    {
+      "name": "VL Kry Model",
+      "path": "../../vl_kry/platform"
+    }
+  ]
+}
+

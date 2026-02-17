@@ -1,0 +1,23 @@
+{
+  "name": "vl-deployment-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for deploying services to different environments",
+  "main": "index.js",
+  "bin": {
+    "vl-deploy": "./index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "deployment",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "inquirer": "^10.2.2"
+  }
+}
+
